@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arrte Ltd — Applied Research &amp; Consultancy</title>
-<meta name="description" content="Arrte Ltd is a research and consultancy practice that documents field-grounded work in mathematics, public health, and organisational effectiveness for institutions, funders, and partners.">
+<meta name="description" content="Arrte Ltd is a research and consultancy practice working across mathematics, public health, organisational development, and social impact, for institutions, funders, and partners.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -16,6 +16,7 @@
     --ink:#212B36;
     --ink-soft:#47525E;
     --graphite:#6E726F;
+    --graphite-soft:#E4E2DA;
     --rust:#9A3A26;
     --rust-soft:#EFD9CE;
     --teal:#2B5C52;
@@ -76,7 +77,7 @@
     letter-spacing:.14em;
     font-size:.85rem;
   }
-  nav{ display:flex; gap:24px; font-family:var(--mono); font-size:.8rem; letter-spacing:.04em; }
+  nav{ display:flex; gap:20px; font-family:var(--mono); font-size:.78rem; letter-spacing:.03em; flex-wrap:wrap; }
   nav a{ color:var(--ink-soft); border-bottom:1px solid transparent; padding-bottom:2px; }
   nav a:hover{ color:var(--rust); border-color:var(--rust); }
 
@@ -99,7 +100,7 @@
     margin:0 0 22px;
     color:var(--ink);
   }
-  p{ margin:0 0 16px; color:var(--ink-soft); max-width:600px; }
+  p{ margin:0 0 16px; color:var(--ink-soft); max-width:620px; }
 
   /* ---------- Hero ---------- */
   .hero{ padding:90px 0 80px; border-bottom:1px solid var(--line); }
@@ -151,7 +152,32 @@
   }
   .pillar p{ font-size:.95rem; margin:0; max-width:none; }
 
-  /* ---------- Case files ---------- */
+  /* ---------- Partnerships ---------- */
+  .partner-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:18px 0 20px;
+  }
+  .partner-tag{
+    font-family:var(--mono);
+    font-size:.78rem;
+    letter-spacing:.02em;
+    border:1px solid var(--line);
+    background:var(--card);
+    padding:6px 12px;
+    color:var(--ink-soft);
+  }
+  .confidentiality-note{
+    font-family:var(--mono);
+    font-size:.78rem;
+    color:var(--graphite);
+    border-left:2px solid var(--line);
+    padding-left:16px;
+    max-width:560px;
+  }
+
+  /* ---------- Case files & impact cards ---------- */
   .case{
     background:var(--card);
     border:1px solid var(--line);
@@ -170,18 +196,20 @@
     letter-spacing:.08em;
     padding:5px 12px;
   }
+  .case-tab.impact-tab{ background:var(--ink-soft); }
   .case-status{
     display:inline-block;
     font-family:var(--mono);
     font-size:.7rem;
     letter-spacing:.06em;
     text-transform:uppercase;
-    color:var(--rust);
-    border:1px solid var(--rust);
-    background:var(--rust-soft);
     padding:3px 10px;
     margin-bottom:16px;
+    border:1px solid;
   }
+  .status-rust{ color:var(--rust); border-color:var(--rust); background:var(--rust-soft); }
+  .status-teal{ color:var(--teal); border-color:var(--teal); background:var(--teal-soft); }
+  .status-graphite{ color:var(--graphite); border-color:var(--graphite); background:var(--graphite-soft); }
   .case h3{
     font-family:var(--serif);
     font-weight:600;
@@ -189,19 +217,48 @@
     margin:0 0 12px;
   }
   .case p{ font-size:.97rem; }
-  .case .credit{
+  .case .meta-line{
     font-family:var(--mono);
     font-size:.78rem;
     color:var(--graphite);
-    font-style:normal;
     margin-top:18px;
     margin-bottom:0;
   }
-  .case.pending{ opacity:.82; }
-  .case.pending .case-tab{ background:var(--graphite); }
+  .case .request-link{
+    display:inline-block;
+    margin-top:14px;
+    font-family:var(--mono);
+    font-size:.8rem;
+    border-bottom:1px solid var(--rust);
+    color:var(--ink);
+    padding-bottom:2px;
+  }
+  .case .request-link:hover{ color:var(--rust); }
+  .section-intro{ max-width:600px; }
 
   /* ---------- About ---------- */
-  .about-grid{ display:flex; flex-direction:column; gap:6px; }
+  .about-flex{
+    display:flex;
+    gap:34px;
+    align-items:flex-start;
+  }
+  .about-photo{
+    flex:0 0 200px;
+    width:200px;
+  }
+  .about-photo img{
+    width:100%;
+    display:block;
+    border:1px solid var(--line);
+  }
+  .about-photo .caption{
+    font-family:var(--mono);
+    font-size:.7rem;
+    color:var(--graphite);
+    margin-top:8px;
+    text-align:center;
+  }
+  .about-text{ flex:1 1 auto; min-width:0; }
   .org-note{
     font-family:var(--mono);
     font-size:.82rem;
@@ -209,13 +266,6 @@
     border-left:2px solid var(--line);
     padding-left:16px;
     margin-top:10px;
-  }
-
-  /* ---------- Collaborators ---------- */
-  .collab-line{
-    border-left:2px solid var(--teal);
-    padding-left:18px;
-    margin:0 0 8px;
   }
 
   /* ---------- Contact ---------- */
@@ -239,6 +289,8 @@
     .pillars{ grid-template-columns:1fr; gap:30px; }
     section{ padding:54px 0; }
     .hero{ padding:60px 0 54px; }
+    .about-flex{ flex-direction:column; }
+    .about-photo{ width:160px; flex-basis:auto; }
   }
 </style>
 </head>
@@ -246,9 +298,10 @@
 
 <header>
   <div class="header-inner">
-    <span class="wordmark">ARRTE</span>
+    <span class="wordmark">ARRTE LTD</span>
     <nav>
-      <a href="#work">Work</a>
+      <a href="#work">Case Files</a>
+      <a href="#impact">Impact</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -260,11 +313,11 @@
   <section class="hero">
     <span class="eyebrow">Field note — London · Cairo · Khartoum</span>
     <h1>Good work, undocumented, doesn't travel.</h1>
-    <p class="lede">Arrte is a research and consultancy practice. We find work that's already happening in classrooms, clinics, and communities, often in resource-constrained settings, and give it the structure that funders, governments, and international bodies need to act on it.</p>
+    <p class="lede">Arrte Ltd is a research and consultancy practice. We find work that's already happening in classrooms, clinics, ministries, and communities, often in resource-constrained settings, and give it the structure that funders, governments, and international bodies need to act on it.</p>
     <a class="cta" href="#contact">Get in touch →</a>
   </section>
 
-  <section id="work">
+  <section id="work-intro">
     <span class="eyebrow">What we do</span>
     <h2>Three things, done rigorously.</h2>
     <div class="pillars">
@@ -283,42 +336,127 @@
     </div>
   </section>
 
-  <section>
+  <section id="partners">
+    <span class="eyebrow">Partnerships &amp; affiliations</span>
+    <h2>Worked alongside, not just for.</h2>
+    <p class="section-intro">Over nine years, Arrte's founder has delivered research and consultancy work in partnership with international agencies, foundations, government institutions, and on-the-ground delivery partners, including:</p>
+    <div class="partner-list">
+      <span class="partner-tag">British Embassy, Khartoum</span>
+      <span class="partner-tag">USAID</span>
+      <span class="partner-tag">Chemonics International</span>
+      <span class="partner-tag">DT Global</span>
+      <span class="partner-tag">Goethe-Institut</span>
+      <span class="partner-tag">Friedrich Ebert Foundation</span>
+      <span class="partner-tag">Sudan Federal Ministry of Youth &amp; Sports</span>
+      <span class="partner-tag">Health from Environment Society, Cairo</span>
+    </div>
+    <p class="confidentiality-note">Out of respect for institutional and diplomatic relationships, the case files below describe the work itself without naming which partner commissioned each engagement.</p>
+  </section>
+
+  <section id="work">
     <span class="eyebrow">Case files</span>
     <h2>Selected work.</h2>
 
     <div class="case">
       <span class="case-tab">CASE 001</span>
-      <span class="case-status">Under review — WHO</span>
-      <h3>Integrated service delivery for HIV, TB, Hepatitis &amp; STIs</h3>
-      <p>In response to a World Health Organization call for case studies on integrated service delivery, Arrte worked with Health from Environment Society in Cairo, who developed and piloted the model on the ground, to translate their implementation experience into a documented case study for international review.</p>
-      <p>WHO has confirmed receipt and is reviewing the submission for inclusion in its guidance on integrated service delivery.</p>
-      <p class="credit">Implementation: Health from Environment Society, Cairo. Research: Dr. Maysoon Abdalla Mohamed Abdelrahman. Translation &amp; submission: Arrte Ltd.</p>
+      <span class="case-status status-teal">Completed — 2014–2015</span>
+      <h3>Currency Risk &amp; Payroll Mathematical Modelling</h3>
+      <p>During a period of severe currency devaluation affecting a government mission abroad, Solara identified a mathematical flaw in how salary budgets were calculated: a static exchange rate assumption that bore no relation to how funds actually moved between currencies. Correcting it exposed a substantial overstatement of true costs and freed up budget that had effectively never been missing.</p>
+      <p>The reallocation funded a ten-month retroactive pay correction for local staff, a 39% increase in real salary value, and a permanent 56% reduction in reported payroll costs, all without new funding.</p>
+      <p class="meta-line">Mathematical modelling &amp; systems analysis led independently by Arrte's founder.</p>
+      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Currency Risk %26 Payroll Modelling">Request the full case study →</a>
     </div>
 
-    <div class="case pending">
+    <div class="case">
       <span class="case-tab">CASE 002</span>
-      <span class="case-status" style="color:var(--graphite); border-color:var(--graphite); background:transparent;">In progress</span>
-      <h3>Teaching Them How to Fish</h3>
-      <p>A case study on community-led education and skills transfer. Full write-up in progress — details to follow.</p>
+      <span class="case-status status-teal">Completed</span>
+      <h3>Workforce Flexibility for Staff Development</h3>
+      <p>At a government mission abroad, four staff members wanted to pursue formal qualifications, engineering degrees, a technical diploma, a business administration degree, but class schedules conflicted with shift patterns, and initial reviews found no way to accommodate them.</p>
+      <p>Working with department managers, Solara mapped existing rostering flexibility and time-off mechanisms into an education-integration framework that required no policy exception and no new budget. All four staff completed their qualifications with zero disruption to operational coverage, and the framework was later adopted as standard practice.</p>
+      <p class="meta-line">Designed and led by Arrte's founder, in partnership with departmental management.</p>
+      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Workforce Flexibility">Request the full case study →</a>
+    </div>
+
+    <div class="case">
+      <span class="case-tab">CASE 003</span>
+      <span class="case-status status-teal">Completed — 2020</span>
+      <h3>Ministry HR &amp; Organisational Reform</h3>
+      <p>Engaged to support a federal government ministry in Sudan through an international development programme, Solara led a structured organisational diagnostic: interviews with every head of department, a ministry-wide staff survey, and a review of existing policy and structure.</p>
+      <p>The consultancy produced new job descriptions for the ministry's 180+ staff, a revised organisational structure proposal, a communications strategy, and a roadmap for competency frameworks and performance management, work directly adopted into the ministry's ongoing reform process.</p>
+      <p class="meta-line">HR &amp; organisational development consultancy, delivered through an international development programme.</p>
+      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Ministry HR %26 Organisational Reform">Request the full case study →</a>
+    </div>
+
+    <div class="case">
+      <span class="case-tab">CASE 004</span>
+      <span class="case-status status-teal">Completed — 2021</span>
+      <h3>Civil Society &amp; Social Enterprise Capacity Assessment</h3>
+      <p>As part of a programme supporting Sudanese civil society, Solara assessed the organisational capacity, governance, and growth readiness of six creative and cultural enterprises across Sudan, spanning drama, digital media, filmmaking, and youth-led cultural initiatives.</p>
+      <p>The assessment combined structured workshops, interviews, and survey data to identify each group's strengths and governance gaps, producing recommendations that fed directly into the wider programme's ongoing support to the sector.</p>
+      <p class="meta-line">Organisational capacity assessment, delivered through an international civil-society programme.</p>
+      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Social Enterprise Capacity Assessment">Request the full case study →</a>
+    </div>
+
+    <div class="case">
+      <span class="case-tab">CASE 005</span>
+      <span class="case-status status-rust">Under review — WHO</span>
+      <h3>Integrated Service Delivery for HIV, TB, Hepatitis &amp; STIs</h3>
+      <p>In response to a World Health Organization call for case studies on integrated service delivery, Arrte worked with Health from Environment Society in Cairo, who developed and piloted the model on the ground, to translate their implementation experience into a documented case study for international review.</p>
+      <p>WHO has confirmed receipt and is reviewing the submission for inclusion in its guidance on integrated service delivery.</p>
+      <p class="meta-line">Implementation: Health from Environment Society, Cairo, led by Amina Agami. Research: Dr. Maysoon Abdalla Mohamed Abdelrahman. Translation &amp; submission: Arrte Ltd.</p>
+    </div>
+  </section>
+
+  <section id="impact">
+    <span class="eyebrow">Community &amp; impact work</span>
+    <h2>Some of this was never billed.</h2>
+    <p class="section-intro">Alongside paid consultancy, Arrte's founder has spent years on self-funded, community-driven work in Sudan, often unpaid, that has reached thousands of families directly.</p>
+
+    <div class="case">
+      <span class="case-tab impact-tab">IMPACT 01</span>
+      <span class="case-status status-graphite">Paused 2023 — rebuilding</span>
+      <h3>Teaching Them How to Fish: Skills Training &amp; Revolving Microfinance</h3>
+      <p>Teaching Them How to Fish channels charitable giving, zakat and sadaqa, into something other than direct aid: a revolving fund that trains people in financial management, resource management, and a trade, then finances them to start their own micro-businesses. Each funded entrepreneur returns 10% of profits into the fund, financing the next cohort. Training was delivered largely by volunteer practitioners, in baking, vocational trades, financial management, and entrepreneurship, who gave their time at no cost.</p>
+      <p>Over more than ten years of continuous, steadily growing operation, the programme reached more than 17,000 families, the majority women-led, and held capital of over 6 million Sudanese pounds (approx. £10,000), before the war that disrupted Sudan in April 2023 halted it entirely, including an active cohort training and funding women and men in fashion design and sewing, which had already given more than 15 families a new source of income.</p>
+      <p>Since then, Solara has begun rebuilding the programme, starting with a Ramadan food-bag distribution covering 1,000 families to test continued donor appetite.</p>
+      <p class="meta-line">Designed, funded, and led by Arrte's founder for over a decade, delivered through a volunteer network of practitioners across Sudan.</p>
+      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Teaching Them How to Fish">Request the full case study →</a>
+    </div>
+
+    <div class="case">
+      <span class="case-tab impact-tab">IMPACT 02</span>
+      <span class="case-status status-teal">Completed</span>
+      <h3>Mobile Clinics During the Khartoum Floods</h3>
+      <p>When seasonal flooding hit Khartoum, Solara led a crowdfunding campaign to fund a rapid medical response for people who couldn't otherwise afford care. The campaign raised enough to run around 14 mobile clinics, staffed by physicians, dentists, biomedical scientists, and pharmacists, many of them young professionals looking for a meaningful way to help, with rented equipment and a stocked supply of free medicine.</p>
+      <p>The initiative met two needs at once: giving early-career medical professionals a direct way to contribute, and reaching flood-affected families who had no other access to care.</p>
+      <p class="meta-line">Crowdfunding and delivery led by Arrte's founder, with volunteer medical professionals.</p>
+      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Mobile Clinics">Request the full case study →</a>
+    </div>
+
+    <div class="case">
+      <span class="case-tab impact-tab">IMPACT 03</span>
+      <span class="case-status status-graphite">Disrupted by political change — 2021</span>
+      <h3>Advocating for Youth Land Access &amp; Food Security</h3>
+      <p>Working with contacts in government, Solara developed and advanced a proposal to allocate land to young people for food production, under structured conditions. The proposal moved through ministerial channels and was nearing approval when a change in government dissolved the transitional administration handling it.</p>
+      <p>The underlying model, residential farming pilots designed to build food security and reduce poverty at community level, remains active work Arrte intends to pursue through non-governmental channels.</p>
+      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Youth Land Access %26 Food Security">Request the full case study →</a>
     </div>
   </section>
 
   <section id="about">
     <span class="eyebrow">About</span>
     <h2>Built on rigor.</h2>
-    <div class="about-grid">
-      <p>Arrte Ltd is led by Solara (Sol) Abdelsamie Adam Ali, who brings together nearly three decades of university-level teaching in applied mathematics and stochastic analysis across Sudanese institutions, sixteen years at the British Embassy in Khartoum, and consulting experience with USAID, Chemonics International, DT Global, and the Friedrich Ebert Foundation.</p>
-      <p>She is a member of the American Mathematical Society and mentors Sudanese professionals in the diaspora through the OAKNA Foundation.</p>
-      <p class="org-note">Arrte Ltd is registered in the UK. Unda Multi-Activities Ltd, a sister organisation, operates in Sudan.</p>
+    <div class="about-flex">
+      <div class="about-photo">
+        <img src="sol-portrait.jpg" alt="Solara Abdelsamie Adam Ali, founder and director of Arrte Ltd">
+        <div class="caption">Solara Ali, Founder &amp; Director</div>
+      </div>
+      <div class="about-text">
+        <p>Arrte Ltd is led by Solara Abdelsamie Adam Ali, who brings together nearly three decades of university-level teaching in applied mathematics and stochastic analysis across Sudanese institutions, sixteen years at the British Embassy in Khartoum, and consulting experience with USAID, Chemonics International, DT Global, and the Friedrich Ebert Foundation.</p>
+        <p>She is a member of the American Mathematical Society and mentored Sudanese professionals in the diaspora through the OAKNA Foundation.</p>
+        <p class="org-note">Arrte Ltd is registered in the UK. Work in Sudan is carried out in partnership with local implementing partners.</p>
+      </div>
     </div>
-  </section>
-
-  <section>
-    <span class="eyebrow">Collaborators</span>
-    <h2>Work like this is built with partners on the ground.</h2>
-    <p class="collab-line">Health from Environment Society, Cairo — implementation partner on integrated public health service delivery, led by Amina Agami.</p>
-    <p class="collab-line">Dr. Maysoon Abdalla Mohamed Abdelrahman — public health research collaborator.</p>
   </section>
 
   <section id="contact">
