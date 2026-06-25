@@ -236,6 +236,43 @@
   .case .request-link:hover{ color:var(--rust); }
   .section-intro{ max-width:600px; }
 
+  /* ---------- Network ---------- */
+  .network-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:26px;
+    margin-top:8px;
+  }
+  .network-card{
+    border-top:3px solid var(--teal);
+    padding-top:16px;
+  }
+  .network-card h3{
+    font-family:var(--serif);
+    font-weight:600;
+    font-size:1.08rem;
+    margin:0 0 4px;
+  }
+  .network-card .role{
+    font-family:var(--mono);
+    font-size:.74rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--teal);
+    display:block;
+    margin-bottom:10px;
+  }
+  .network-card p{ font-size:.93rem; margin:0; max-width:none; }
+  .network-note{
+    font-family:var(--mono);
+    font-size:.78rem;
+    color:var(--graphite);
+    border-left:2px solid var(--line);
+    padding-left:16px;
+    margin-top:28px;
+    max-width:560px;
+  }
+
   /* ---------- About ---------- */
   .about-flex{
     display:flex;
@@ -287,6 +324,7 @@
 
   @media (max-width:680px){
     .pillars{ grid-template-columns:1fr; gap:30px; }
+    .network-grid{ grid-template-columns:1fr; gap:30px; }
     section{ padding:54px 0; }
     .hero{ padding:60px 0 54px; }
     .about-flex{ flex-direction:column; }
@@ -302,6 +340,7 @@
     <nav>
       <a href="#work">Case Files</a>
       <a href="#impact">Impact</a>
+      <a href="#network">Network</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -441,6 +480,50 @@
       <p>The underlying model, residential farming pilots designed to build food security and reduce poverty at community level, remains active work Arrte intends to pursue through non-governmental channels.</p>
       <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Youth Land Access %26 Food Security">Request the full case study →</a>
     </div>
+  </section>
+
+  <section id="network">
+    <span class="eyebrow">Network</span>
+    <h2>This isn't a one-person practice.</h2>
+    <p class="section-intro">Arrte's work is carried out alongside a transdisciplinary network of independent collaborators, each leading their own team or practice in their own field. None are employed by Arrte Ltd; each is a separate professional with their own institution, team, and body of work, who Arrte partners with project by project.</p>
+    <div class="network-grid">
+      <div class="network-card">
+        <h3>Samir Abdelsamie Adam Ali</h3>
+        <span class="role">Aviation systems</span>
+        <p>Co-founder of Arrte Ltd; aviation systems specialist; leads ground operations teams as Deputy Manager of Ground Operations at Sun Air Aviation.</p>
+      </div>
+      <div class="network-card">
+        <h3>Dr. Maysoon Abdalla Mohamed Abdelrahman</h3>
+        <span class="role">Public health research</span>
+        <p>Leads public health research engagements; led the research translation behind Arrte's WHO case study on integrated HIV, TB, Hepatitis &amp; STI service delivery, in partnership with Health from Environment Society, Cairo.</p>
+      </div>
+      <div class="network-card">
+        <h3>Dr. Omer Abdalla Ahmed Hamdi</h3>
+        <span class="role">Natural products chemistry</span>
+        <p>Leads a research group in natural products chemistry, based in Sudan; member of the Royal Society of Chemistry; author of 30+ papers (h-index 13); previously held postdoctoral positions at Liverpool John Moores University and Kaohsiung Medical University.</p>
+      </div>
+      <div class="network-card">
+        <h3>Dr. Mohamed Hassan Ali Khalid</h3>
+        <span class="role">Orthopaedic surgery</span>
+        <p>Leads surgical teams as an orthopaedic surgeon, practising across Sudan and Egypt.</p>
+      </div>
+      <div class="network-card">
+        <h3>Dr. Afraa Abusalih</h3>
+        <span class="role">Environmental nanotechnology</span>
+        <p>Leads environmental nanotechnology research, working across Sudan and the United States.</p>
+      </div>
+      <div class="network-card">
+        <h3>Prof. Intesar Elrashid</h3>
+        <span class="role">Stochastic modelling</span>
+        <p>Leads the Faculty of Computer Science and Mathematics at Bahri University as Dean; stochastic modelling specialist; co-author with Arrte's founder on research examining the impact of war on cattle populations in Sudan.</p>
+      </div>
+      <div class="network-card">
+        <h3>Dr. Sohair Shommo</h3>
+        <span class="role">Nutrition research</span>
+        <p>Leads nutrition research as Associate Professor of Nutrition at the University of Khartoum and Hail University.</p>
+      </div>
+    </div>
+    <p class="network-note">Collaborators, not staff: each works independently and is engaged by Arrte on a project basis.</p>
   </section>
 
   <section id="about">
