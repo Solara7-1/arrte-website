@@ -4,240 +4,131 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arrte Ltd — Applied Research &amp; Consultancy</title>
-<meta name="description" content="Arrte Ltd is a research and consultancy practice applying quantitative research, mathematical modelling, and organisational development across development, public health, education, and sustainability.">
+<meta name="description" content="Arrte Ltd is a UK-registered research and consultancy practice applying quantitative research, mathematical modelling, and organisational development across development, public health, education, and sustainability.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#EFEBDD;
-    --paper-deep:#E2DCC6;
-    --card:#F7F4EA;
-    --ink:#212B36;
-    --ink-soft:#47525E;
-    --graphite:#6E726F;
-    --graphite-soft:#E4E2DA;
-    --rust:#9A3A26;
-    --rust-soft:#EFD9CE;
-    --teal:#2B5C52;
-    --teal-soft:#DCE7E1;
+    --paper:#EFEBDD; --card:#F7F4EA; --ink:#212B36; --ink-soft:#47525E;
+    --graphite:#6E726F; --graphite-soft:#E4E2DA;
+    --rust:#9A3A26; --rust-soft:#EFD9CE;
+    --teal:#2B5C52; --teal-soft:#DCE7E1;
     --line:rgba(33,43,54,.16);
-    --serif:'Source Serif 4', Georgia, serif;
-    --sans:'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    --mono:'IBM Plex Mono', 'SF Mono', Consolas, monospace;
+    --serif:'Source Serif 4',Georgia,serif;
+    --sans:'IBM Plex Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+    --mono:'IBM Plex Mono','SF Mono',Consolas,monospace;
   }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*{transition:none!important;}}
+  a{color:inherit;text-decoration:none;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--rust);outline-offset:3px;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 28px;}
 
-  *{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; }
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--sans);
-    font-size:16px;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  @media (prefers-reduced-motion: reduce){
-    html{ scroll-behavior:auto; }
-    *{ transition:none !important; }
-  }
+  /* HEADER */
+  header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line);}
+  .header-inner{max-width:760px;margin:0 auto;padding:18px 28px;display:flex;align-items:center;justify-content:space-between;}
+  .wordmark{font-family:var(--mono);font-weight:500;letter-spacing:.14em;font-size:.85rem;}
+  nav{display:flex;gap:18px;font-family:var(--mono);font-size:.75rem;letter-spacing:.03em;flex-wrap:wrap;}
+  nav a{color:var(--ink-soft);border-bottom:1px solid transparent;padding-bottom:2px;}
+  nav a:hover{color:var(--rust);border-color:var(--rust);}
 
-  a{ color:inherit; text-decoration:none; }
-  a:focus-visible, button:focus-visible{
-    outline:2px solid var(--rust);
-    outline-offset:3px;
-  }
+  /* SHARED */
+  .eyebrow{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);display:inline-block;margin-bottom:14px;}
+  section{padding:74px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3.4vw,2.3rem);margin:0 0 22px;color:var(--ink);}
+  p{margin:0 0 16px;color:var(--ink-soft);max-width:620px;}
+  .section-intro{max-width:600px;}
 
-  .wrap{ max-width:760px; margin:0 auto; padding:0 28px; }
+  /* HERO */
+  .hero{padding:90px 0 80px;border-bottom:1px solid var(--line);}
+  .hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.12;margin:0 0 24px;max-width:620px;}
+  .hero p.lede{font-size:1.05rem;max-width:540px;margin-bottom:30px;}
+  .cta{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.85rem;letter-spacing:.04em;color:var(--ink);border-bottom:1.5px solid var(--rust);padding-bottom:3px;transition:gap .15s ease,color .15s ease;}
+  .cta:hover{gap:13px;color:var(--rust);}
 
-  /* ---------- Header ---------- */
-  header{
-    position:sticky; top:0; z-index:10;
-    background:var(--paper);
-    border-bottom:1px solid var(--line);
-  }
-  .header-inner{
-    max-width:760px; margin:0 auto; padding:18px 28px;
-    display:flex; align-items:center; justify-content:space-between;
-  }
-  .wordmark{ font-family:var(--mono); font-weight:500; letter-spacing:.14em; font-size:.85rem; }
-  nav{ display:flex; gap:18px; font-family:var(--mono); font-size:.75rem; letter-spacing:.03em; flex-wrap:wrap; }
-  nav a{ color:var(--ink-soft); border-bottom:1px solid transparent; padding-bottom:2px; }
-  nav a:hover{ color:var(--rust); border-color:var(--rust); }
+  /* APPROACH PILLARS */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:8px;}
+  .pillar{border-top:3px solid var(--teal);padding-top:16px;}
+  .pillar h3{font-family:var(--mono);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin:0 0 10px;}
+  .pillar p{font-size:.95rem;margin:0;max-width:none;}
 
-  /* ---------- Shared ---------- */
-  .eyebrow{
-    font-family:var(--mono); font-size:.74rem; letter-spacing:.12em;
-    text-transform:uppercase; color:var(--rust);
-    display:inline-block; margin-bottom:14px;
-  }
-  section{ padding:74px 0; border-bottom:1px solid var(--line); }
-  section:last-of-type{ border-bottom:none; }
-  h2{
-    font-family:var(--serif); font-weight:600;
-    font-size:clamp(1.7rem,3.4vw,2.3rem);
-    margin:0 0 22px; color:var(--ink);
-  }
-  p{ margin:0 0 16px; color:var(--ink-soft); max-width:620px; }
-  .section-intro{ max-width:600px; }
+  /* SERVICES */
+  .service-category{margin-bottom:48px;padding-bottom:48px;border-bottom:1px solid var(--line);}
+  .service-category:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+  .category-number{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;color:var(--rust);display:block;margin-bottom:6px;}
+  .service-category h3{font-family:var(--serif);font-weight:600;font-size:1.35rem;margin:0 0 8px;color:var(--ink);}
+  .category-buyer{font-family:var(--mono);font-size:.82rem;color:var(--teal);margin:0 0 18px;max-width:none;font-style:italic;}
+  .sub-services{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+  .sub-tag{font-family:var(--mono);font-size:.75rem;letter-spacing:.02em;border:1px solid var(--line);background:var(--card);padding:5px 12px;color:var(--ink-soft);}
 
-  /* ---------- Hero ---------- */
-  .hero{ padding:90px 0 80px; border-bottom:1px solid var(--line); }
-  .hero h1{
-    font-family:var(--serif); font-weight:700;
-    font-size:clamp(2.1rem,6vw,3.4rem);
-    line-height:1.12; margin:0 0 24px; max-width:620px;
-  }
-  .hero p.lede{ font-size:1.05rem; max-width:540px; margin-bottom:30px; }
-  .cta{
-    display:inline-flex; align-items:center; gap:8px;
-    font-family:var(--mono); font-size:.85rem; letter-spacing:.04em;
-    color:var(--ink); border-bottom:1.5px solid var(--rust);
-    padding-bottom:3px; transition:gap .15s ease, color .15s ease;
-  }
-  .cta:hover{ gap:13px; color:var(--rust); }
+  /* WHO WE WORK WITH */
+  .buyer-list{margin-top:8px;}
+  .buyer-line{border-left:3px solid var(--rust);padding:12px 0 12px 18px;margin-bottom:10px;}
+  .buyer-line p{font-size:.97rem;margin:0;max-width:none;}
 
-  /* ---------- Approach pillars ---------- */
-  .pillars{ display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:8px; }
-  .pillar{ border-top:3px solid var(--teal); padding-top:16px; }
-  .pillar h3{
-    font-family:var(--mono); font-size:.82rem; letter-spacing:.1em;
-    text-transform:uppercase; color:var(--teal); margin:0 0 10px;
-  }
-  .pillar p{ font-size:.95rem; margin:0; max-width:none; }
+  /* ABOUT */
+  .about-flex{display:flex;gap:34px;align-items:flex-start;}
+  .about-photo{flex:0 0 200px;width:200px;}
+  .about-photo img{width:100%;display:block;border:1px solid var(--line);}
+  .about-photo .caption{font-family:var(--mono);font-size:.7rem;color:var(--graphite);margin-top:8px;text-align:center;}
+  .about-text{flex:1 1 auto;min-width:0;}
+  .org-note{font-family:var(--mono);font-size:.82rem;color:var(--graphite);border-left:2px solid var(--line);padding-left:16px;margin-top:10px;}
 
-  /* ---------- Services ---------- */
-  .service{ margin-bottom:36px; padding-bottom:36px; border-bottom:1px solid var(--line); }
-  .service:last-child{ border-bottom:none; margin-bottom:0; padding-bottom:0; }
-  .service-number{
-    font-family:var(--mono); font-size:.74rem; letter-spacing:.1em;
-    color:var(--rust); display:block; margin-bottom:8px;
-  }
-  .service h3{
-    font-family:var(--serif); font-weight:600; font-size:1.25rem;
-    margin:0 0 12px; color:var(--ink);
-  }
-  .service p{ font-size:.97rem; }
-  .service .buyer{
-    font-family:var(--mono); font-size:.78rem; color:var(--graphite);
-    border-left:2px solid var(--teal); padding-left:14px;
-    margin-top:14px; margin-bottom:0; max-width:none;
-  }
+  /* NETWORK */
+  .network-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:8px;}
+  .network-card{border-top:3px solid var(--teal);padding-top:16px;}
+  .network-card h3{font-family:var(--serif);font-weight:600;font-size:1.08rem;margin:0 0 4px;}
+  .network-card .role{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);display:block;margin-bottom:10px;}
+  .network-card p{font-size:.93rem;margin:0;max-width:none;}
+  .network-note{font-family:var(--mono);font-size:.78rem;color:var(--graphite);border-left:2px solid var(--line);padding-left:16px;margin-top:28px;max-width:560px;}
 
-  /* ---------- Who we work with ---------- */
-  .buyer-list{ margin-top:8px; }
-  .buyer-line{
-    border-left:3px solid var(--rust);
-    padding:12px 0 12px 18px;
-    margin-bottom:10px;
-  }
-  .buyer-line p{ font-size:.97rem; margin:0; max-width:none; }
+  /* PARTNERSHIPS */
+  .partner-list{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 20px;}
+  .partner-tag{font-family:var(--mono);font-size:.78rem;letter-spacing:.02em;border:1px solid var(--line);background:var(--card);padding:6px 12px;color:var(--ink-soft);}
+  .confidentiality-note{font-family:var(--mono);font-size:.78rem;color:var(--graphite);border-left:2px solid var(--line);padding-left:16px;max-width:560px;}
 
-  /* ---------- Case files ---------- */
-  .case{
-    background:var(--card); border:1px solid var(--line);
-    margin-bottom:24px; position:relative; padding:34px 30px 30px;
-  }
-  .case-tab{
-    position:absolute; top:-13px; left:28px;
-    background:var(--teal); color:var(--paper);
-    font-family:var(--mono); font-size:.72rem; letter-spacing:.08em; padding:5px 12px;
-  }
-  .case-tab.impact-tab{ background:var(--ink-soft); }
-  .case-tab.flagship-tab{ background:var(--rust); }
-  .case-status{
-    display:inline-block; font-family:var(--mono); font-size:.7rem;
-    letter-spacing:.06em; text-transform:uppercase;
-    padding:3px 10px; margin-bottom:16px; border:1px solid;
-  }
-  .status-rust{ color:var(--rust); border-color:var(--rust); background:var(--rust-soft); }
-  .status-teal{ color:var(--teal); border-color:var(--teal); background:var(--teal-soft); }
-  .status-graphite{ color:var(--graphite); border-color:var(--graphite); background:var(--graphite-soft); }
-  .case h3{ font-family:var(--serif); font-weight:600; font-size:1.3rem; margin:0 0 12px; }
-  .case p{ font-size:.97rem; }
-  .case .meta-line{
-    font-family:var(--mono); font-size:.78rem; color:var(--graphite);
-    margin-top:18px; margin-bottom:0;
-  }
-  .case .request-link{
-    display:inline-block; margin-top:14px;
-    font-family:var(--mono); font-size:.8rem;
-    border-bottom:1px solid var(--rust); color:var(--ink); padding-bottom:2px;
-  }
-  .case .request-link:hover{ color:var(--rust); }
-  .stats-line{
-    font-family:var(--mono); font-size:.82rem; letter-spacing:.04em;
-    color:var(--teal); margin:18px 0 0; border-top:1px solid var(--line);
-    padding-top:14px;
-  }
+  /* ARRTE REVIEW */
+  .edition-current{background:var(--card);border:1px solid var(--line);padding:34px 30px 30px;position:relative;margin-bottom:32px;}
+  .edition-flag{position:absolute;top:-13px;left:28px;background:var(--rust);color:var(--paper);font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;padding:5px 14px;}
+  .edition-meta{font-family:var(--mono);font-size:.75rem;color:var(--graphite);margin-bottom:14px;letter-spacing:.04em;}
+  .edition-current h3{font-family:var(--serif);font-weight:600;font-size:1.3rem;margin:0 0 12px;}
+  .edition-current p{font-size:.97rem;}
+  .edition-photos{display:flex;gap:12px;margin:20px 0 18px;}
+  .edition-photos img{width:50%;height:200px;object-fit:cover;border:1px solid var(--line);}
+  .request-link{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:.8rem;border-bottom:1px solid var(--rust);color:var(--ink);padding-bottom:2px;}
+  .request-link:hover{color:var(--rust);}
+  .archive-heading{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--graphite);margin:32px 0 16px;display:block;}
+  .archive-note{font-family:var(--mono);font-size:.8rem;color:var(--graphite);border-left:2px solid var(--line);padding-left:16px;}
+  .issn-note{font-family:var(--mono);font-size:.76rem;color:var(--graphite);margin-top:18px;}
 
-  /* ---------- Partnerships ---------- */
-  .partner-list{ display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 20px; }
-  .partner-tag{
-    font-family:var(--mono); font-size:.78rem; letter-spacing:.02em;
-    border:1px solid var(--line); background:var(--card);
-    padding:6px 12px; color:var(--ink-soft);
-  }
-  .confidentiality-note{
-    font-family:var(--mono); font-size:.78rem; color:var(--graphite);
-    border-left:2px solid var(--line); padding-left:16px; max-width:560px;
-  }
+  /* COMMUNITY IMPACT */
+  .impact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:8px;}
+  .impact-card{border-top:3px solid var(--ink-soft);padding-top:16px;}
+  .impact-card h3{font-family:var(--serif);font-weight:600;font-size:1.1rem;margin:0 0 10px;}
+  .impact-card p{font-size:.95rem;margin:0;max-width:none;}
 
-  /* ---------- Network ---------- */
-  .network-grid{ display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:8px; }
-  .network-card{ border-top:3px solid var(--teal); padding-top:16px; }
-  .network-card h3{ font-family:var(--serif); font-weight:600; font-size:1.08rem; margin:0 0 4px; }
-  .network-card .role{
-    font-family:var(--mono); font-size:.74rem; letter-spacing:.06em;
-    text-transform:uppercase; color:var(--teal); display:block; margin-bottom:10px;
-  }
-  .network-card p{ font-size:.93rem; margin:0; max-width:none; }
-  .network-note{
-    font-family:var(--mono); font-size:.78rem; color:var(--graphite);
-    border-left:2px solid var(--line); padding-left:16px;
-    margin-top:28px; max-width:560px;
-  }
+  /* CONTACT */
+  .contact-block{display:flex;flex-direction:column;gap:10px;margin-top:8px;}
+  .contact-row{font-family:var(--mono);font-size:.95rem;}
+  .contact-row a{border-bottom:1px solid var(--line);}
+  .contact-row a:hover{border-color:var(--rust);color:var(--rust);}
 
-  /* ---------- About ---------- */
-  .about-flex{ display:flex; gap:34px; align-items:flex-start; }
-  .about-photo{ flex:0 0 200px; width:200px; }
-  .about-photo img{ width:100%; display:block; border:1px solid var(--line); }
-  .about-photo .caption{
-    font-family:var(--mono); font-size:.7rem; color:var(--graphite);
-    margin-top:8px; text-align:center;
-  }
-  .about-text{ flex:1 1 auto; min-width:0; }
-  .org-note{
-    font-family:var(--mono); font-size:.82rem; color:var(--graphite);
-    border-left:2px solid var(--line); padding-left:16px; margin-top:10px;
-  }
+  /* FOOTER */
+  footer{padding:38px 0 50px;font-family:var(--mono);font-size:.74rem;color:var(--graphite);letter-spacing:.02em;}
+  .footer-reg{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:.72rem;}
 
-  /* ---------- Contact ---------- */
-  .contact-block{ display:flex; flex-direction:column; gap:10px; margin-top:8px; }
-  .contact-row{ font-family:var(--mono); font-size:.95rem; }
-  .contact-row a{ border-bottom:1px solid var(--line); }
-  .contact-row a:hover{ border-color:var(--rust); color:var(--rust); }
-
-  /* ---------- Footer ---------- */
-  footer{
-    padding:38px 0 50px;
-    font-family:var(--mono); font-size:.74rem;
-    color:var(--graphite); letter-spacing:.02em;
-  }
-  .footer-reg{
-    margin-top:10px; padding-top:10px;
-    border-top:1px solid var(--line);
-    font-size:.72rem;
-  }
-
-  @media (max-width:680px){
-    .pillars{ grid-template-columns:1fr; gap:30px; }
-    .network-grid{ grid-template-columns:1fr; gap:30px; }
-    section{ padding:54px 0; }
-    .hero{ padding:60px 0 54px; }
-    .about-flex{ flex-direction:column; }
-    .about-photo{ width:160px; flex-basis:auto; }
+  @media(max-width:680px){
+    .pillars,.network-grid,.impact-grid{grid-template-columns:1fr;gap:30px;}
+    .edition-photos{flex-direction:column;}
+    .edition-photos img{width:100%;height:180px;}
+    section{padding:54px 0;}
+    .hero{padding:60px 0 54px;}
+    .about-flex{flex-direction:column;}
+    .about-photo{width:160px;flex-basis:auto;}
   }
 </style>
 </head>
@@ -249,22 +140,25 @@
     <nav>
       <a href="#approach">Approach</a>
       <a href="#services">Services</a>
-      <a href="#work">Case Files</a>
-      <a href="#impact">Impact</a>
-      <a href="#network">Network</a>
       <a href="#about">About</a>
+      <a href="#network">Network</a>
+      <a href="#review">Arrte Review</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
+
+  <!-- HERO -->
   <section class="hero">
     <span class="eyebrow">Field note — London · Cairo · Khartoum</span>
     <h1>Good work, undocumented, doesn't travel.</h1>
-    <p class="lede">Arrte Ltd is a research and consultancy practice. We apply quantitative research and mathematical modelling to real problems, and we turn work that is already producing results on the ground into something funders, governments, and institutions can act on.</p>
+    <p class="lede">Arrte Ltd is a UK-registered research and consultancy practice. We apply quantitative research and mathematical modelling to real problems, and we turn work that is already producing results on the ground into something funders, governments, and institutions can act on.</p>
     <a class="cta" href="#contact">Get in touch →</a>
   </section>
+
+  <!-- APPROACH -->
   <section id="approach">
     <span class="eyebrow">Approach</span>
     <h2>Three things, done rigorously.</h2>
@@ -283,62 +177,80 @@
       </div>
     </div>
   </section>
+
+  <!-- SERVICES -->
   <section id="services">
     <span class="eyebrow">Services</span>
-    <h2>Four things you can buy.</h2>
-    <p class="section-intro">Arrte sells four things. Each exists because we have done it in the field, not because a market survey said we should. Every engagement ends with something you own: a document, a system, a set of tools that works after we leave.</p>
+    <h2>Three categories. All grounded in registered practice.</h2>
+    <p class="section-intro">Every service Arrte offers is anchored in its UK Companies House registration. What follows is not a wish list; it is a documented track record organised by what we are registered and qualified to deliver.</p>
 
-    <div style="margin-top:36px;">
-      <div class="service">
-        <span class="service-number">01</span>
-        <h3>Quantitative research and modelling</h3>
-        <p>Statistical analysis, mathematical modelling, survey design and analysis, forecasting, and evaluation analytics, for programmes, policy, and operations. This is the discipline underneath everything else on this page: structures get corrected because we model them first, decisions hold because every scenario was costed, findings survive review because the statistics do.</p>
-        <p>We take the problem, build the mathematics around it, and hand back analysis your own team can interrogate: methods stated, assumptions visible, no black box. This is the work behind Case File 001: a flawed exchange-rate assumption identified and remodelled, funding a 39 percent real salary correction and a permanent 56 percent payroll reduction, without a pound of new money. Scoped studies run from two weeks to six months.</p>
-        <p class="buyer">For anyone whose decisions, programmes, or research need numbers that hold: funders, governments, humanitarians, ministries, companies, academics, and researchers working in the field or from a desk.</p>
+    <div style="margin-top:40px;">
+
+      <div class="service-category">
+        <span class="category-number">SIC 70229</span>
+        <h3>Consulting and Organisational Development</h3>
+        <p class="category-buyer">For government institutions, NGOs, international missions, and companies facing structural, people, or performance challenges they cannot resolve from inside.</p>
+        <p>Organisational diagnostics and restructuring; HR reform and job architecture; salary structure design; workforce planning and flexibility frameworks; capacity assessments; career coaching; business basics coaching; proposal writing; peer reviewing.</p>
+        <div class="sub-services">
+          <span class="sub-tag">Organisational diagnostics</span>
+          <span class="sub-tag">HR reform</span>
+          <span class="sub-tag">Job architecture</span>
+          <span class="sub-tag">Salary structures</span>
+          <span class="sub-tag">Workforce planning</span>
+          <span class="sub-tag">Capacity assessments</span>
+          <span class="sub-tag">Career coaching</span>
+          <span class="sub-tag">Business coaching</span>
+          <span class="sub-tag">Proposal writing</span>
+          <span class="sub-tag">Peer reviewing</span>
+        </div>
       </div>
 
-      <div class="service">
-        <span class="service-number">02</span>
-        <h3>Evidence and documentation for funders</h3>
-        <p>Programmes end. Reports get filed. The knowledge inside them usually dies there. We turn field work into documents that survive scrutiny: case studies, evaluations, learning reviews, and reporting that reads like the work actually happened, because we go and check that it did.</p>
-        <p>An engagement runs four to twelve weeks. We interview, verify, write, and hand over material you own outright.</p>
-        <p class="buyer">For funders and foundations closing out or renewing programmes, and for implementers who did good work and cannot prove it.</p>
+      <div class="service-category">
+        <span class="category-number">SIC 72190</span>
+        <h3>Quantitative Research and Modelling</h3>
+        <p class="category-buyer">For anyone whose decisions, programmes, or research need numbers that hold: funders, governments, humanitarians, ministries, companies, academics, and researchers working in the field or from a desk.</p>
+        <p>Mathematical modelling; statistical analysis; survey design and analysis; forecasting; evaluation analytics; data interpretation. Methods stated, assumptions visible, no black box. Studies run from two weeks to six months.</p>
+        <div class="sub-services">
+          <span class="sub-tag">Mathematical modelling</span>
+          <span class="sub-tag">Statistical analysis</span>
+          <span class="sub-tag">Survey design</span>
+          <span class="sub-tag">Forecasting</span>
+          <span class="sub-tag">Evaluation analytics</span>
+          <span class="sub-tag">Data interpretation</span>
+        </div>
       </div>
 
-      <div class="service">
-        <span class="service-number">03</span>
-        <h3>Organisational development and HR reform</h3>
-        <p>Salary structures, job architecture, recruitment systems, capacity assessments, restructuring under pressure. We diagnose before we build, and we build things staff can run without us. This is the work behind Case Files 002, 003, and 004: over 180 job descriptions written for a federal ministry, a workforce flexibility framework adopted as standard practice, and capacity assessments across six enterprises. Engagements run two to six months: diagnosis first, then the build, then a documented handover.</p>
-        <p class="buyer">For government institutions, NGOs, and companies facing reform they cannot staff internally.</p>
+      <div class="service-category">
+        <span class="category-number">SIC 72200</span>
+        <h3>Social Research and Documentation</h3>
+        <p class="category-buyer">For funders and foundations who need to know what happened to their money, implementers who did good work and cannot prove it, and universities or education providers working in complex or low-resource settings.</p>
+        <p>Evidence and documentation for funders; community and civil society research; research methods training and support; education systems research and design; case study and learning review production; programme evaluations. Engagements run four to twelve weeks.</p>
+        <div class="sub-services">
+          <span class="sub-tag">Evidence documentation</span>
+          <span class="sub-tag">Civil society research</span>
+          <span class="sub-tag">Research methods training</span>
+          <span class="sub-tag">Education systems design</span>
+          <span class="sub-tag">Programme evaluation</span>
+          <span class="sub-tag">Learning reviews</span>
+        </div>
       </div>
 
-      <div class="service">
-        <span class="service-number">04</span>
-        <h3>Education systems for hard places</h3>
-        <p>Accredited education, delivered where the textbooks say it cannot be: distributed students, multiple languages, low bandwidth, no proctoring infrastructure, markers who are not specialists. We design the whole system: curriculum, assessment that non-specialists can mark reliably, deep-skill assessment that specialists mark centrally, and student support that runs on the cheapest tools that exist.</p>
-        <p>This is not theory. It is running now, at scale. See Case File 006. Engagements range from a single assessment redesign to full programme architecture, and include training the people who will run it.</p>
-        <p class="buyer">For universities, education providers, and funders delivering into displacement, conflict, or low-connectivity settings.</p>
-      </div>
     </div>
   </section>
+
+  <!-- WHO WE WORK WITH -->
   <section id="buyers">
     <span class="eyebrow">Who we work with</span>
     <h2>If any of this is your problem, we should talk.</h2>
     <div class="buyer-list">
-      <div class="buyer-line">
-        <p>INGOs and implementers who need analysis and documentation with field credibility, not consultancy gloss.</p>
-      </div>
-      <div class="buyer-line">
-        <p>Funders and foundations who need to know what happened to their money, written in language their boards actually read.</p>
-      </div>
-      <div class="buyer-line">
-        <p>Government institutions and ministries facing reform they cannot staff from inside.</p>
-      </div>
-      <div class="buyer-line">
-        <p>Universities and education providers delivering into displacement, conflict, or low connectivity, or trying to.</p>
-      </div>
+      <div class="buyer-line"><p>INGOs and implementers who need analysis and documentation with field credibility, not consultancy gloss.</p></div>
+      <div class="buyer-line"><p>Funders and foundations who need to know what happened to their money, written in language their boards actually read.</p></div>
+      <div class="buyer-line"><p>Government institutions and ministries facing reform they cannot staff from inside.</p></div>
+      <div class="buyer-line"><p>Universities and education providers delivering into displacement, conflict, or low connectivity, or trying to.</p></div>
     </div>
   </section>
+
+  <!-- ABOUT -->
   <section id="about">
     <span class="eyebrow">About</span>
     <h2>Built on rigour.</h2>
@@ -354,10 +266,12 @@
       </div>
     </div>
   </section>
+
+  <!-- NETWORK -->
   <section id="network">
     <span class="eyebrow">Network</span>
     <h2>This isn't a one-person practice.</h2>
-    <p class="section-intro">Quantitative research rarely stays inside one discipline. Arrte's work draws on a transdisciplinary network of independent collaborators spanning multiple fields, each leading their own team or practice. None are employed by Arrte Ltd; each is engaged on a project basis as the work requires. The WHO case study below is one example of what this network produces in practice.</p>
+    <p class="section-intro">Quantitative research rarely stays inside one discipline. Arrte's work draws on a transdisciplinary network of independent collaborators spanning multiple fields, each leading their own team or practice. None are employed by Arrte Ltd; each is engaged on a project basis as the work requires.</p>
     <div class="network-grid">
       <div class="network-card">
         <h3>Samir Abdelsamie Adam Ali</h3>
@@ -367,12 +281,12 @@
       <div class="network-card">
         <h3>Dr. Maysoon Abdalla Mohamed Abdelrahman</h3>
         <span class="role">Public health research</span>
-        <p>Leads public health research engagements in Cairo; led the research translation behind Arrte's WHO case study on integrated HIV, TB, Hepatitis &amp; STI service delivery.</p>
+        <p>Leads public health research engagements in Cairo; research collaborator on Arrte's WHO submission on integrated HIV, TB, Hepatitis and STI service delivery.</p>
       </div>
       <div class="network-card">
         <h3>Dr. Omer Abdalla Ahmed Hamdi</h3>
         <span class="role">Industrial chemistry</span>
-        <p>Leads a research group in natural products and industrial chemistry, based in Sudan; member of the Royal Society of Chemistry; author of 30+ papers (h-index 13).</p>
+        <p>Leads a research group in natural products and industrial chemistry in Sudan; member of the Royal Society of Chemistry; author of 30+ papers (h-index 13).</p>
       </div>
       <div class="network-card">
         <h3>Dr. Mohamed Hassan Ali Khalid</h3>
@@ -387,7 +301,7 @@
       <div class="network-card">
         <h3>Prof. Intesar Elrashid</h3>
         <span class="role">Stochastic modelling</span>
-        <p>Dean of the Faculty of Computer Science and Mathematics at a Sudanese university; stochastic modelling specialist; co-author with Arrte's founder on research examining the impact of war on cattle populations in Sudan.</p>
+        <p>Dean of the Faculty of Computer Science and Mathematics at a Sudanese university; co-author with Arrte's founder on research examining the impact of war on cattle populations in Sudan.</p>
       </div>
       <div class="network-card">
         <h3>Dr. Sohair Shommo</h3>
@@ -397,6 +311,8 @@
     </div>
     <p class="network-note">Collaborators, not staff: each works independently and is engaged by Arrte on a project basis.</p>
   </section>
+
+  <!-- PARTNERSHIPS -->
   <section id="partners">
     <span class="eyebrow">Partnerships &amp; affiliations</span>
     <h2>Worked alongside, not just for.</h2>
@@ -411,109 +327,51 @@
       <span class="partner-tag">A federal government ministry, Sudan</span>
       <span class="partner-tag">Health from Environment Society, Cairo</span>
     </div>
-    <p class="confidentiality-note">Some partners are named; others are described by category at their preference. Case files describe the work without attributing it to any partner.</p>
+    <p class="confidentiality-note">Some partners are named; others are described by category at their preference. Published papers in Arrte Review describe the work without attributing it to any specific partner.</p>
   </section>
-  <section id="work">
-    <span class="eyebrow">Case files</span>
-    <h2>Selected work.</h2>
 
-    <!-- CASE 006 — FLAGSHIP -->
-    <div class="case">
-      <span class="case-tab flagship-tab">CASE 006 — ACTIVE</span>
-      <span class="case-status status-rust">Active — 2024 to present</span>
-      <h3>A mathematics department that fits in a phone</h3>
-      <p>The war scattered a university. Students who once shared lecture halls now sit in examination centres across several countries, on unstable connections, in more than one language, many of them displaced, working, or both.</p>
-      <p class="confidentiality-note" style="margin-bottom:16px;">Scope note: the teaching is carried out by Arrte's founder in her personal capacity as an employed mathematics lecturer, entirely independent of Arrte Ltd. No teaching income flows through Arrte Ltd. The methodology was designed by the founder; Arrte's work is documenting, evaluating, and developing it into a transferable model. The academic employment is hers alone; the consulting product is the company's.</p>
-      <p>Six mathematics courses run through that environment: complex analysis, dynamical systems, graph theory, approximation theory, rings and modules, and discrete mathematics. Close to a thousand students across the year. The system that makes it work was designed, not improvised.</p>
-      <p>Assessment is split into two instruments: objective examinations that any staff member at any centre can mark against a key, and homework carrying thirty percent of every grade, marked centrally, where proof and construction live. Student support runs on the cheapest tool available, an open channel where students send photographs of their working and argue through proofs all term long. It doubles as continuous authentication. By exam day, the teacher can predict most marks before the papers come back.</p>
-      <p>Lectures are built on storytelling, real application, and a teacher willing to be wrong in front of a thousand people. That last part is what makes students willing to ask. The majority pass. The ones who outsourced their thinking do not; the exam finds them without any proctoring software at all.</p>
-      <div class="stats-line">~1,000 students &nbsp;·&nbsp; 16 centres &nbsp;·&nbsp; multiple countries &nbsp;·&nbsp; 6 courses &nbsp;·&nbsp; majority pass rate</div>
-      <p class="meta-line">The methodology is being written up as a transferable model for accredited education in conflict-affected and low-connectivity settings.</p>
-      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case File 006 — Education Systems">Ask about this case file →</a>
+  <!-- ARRTE REVIEW -->
+  <section id="review">
+    <span class="eyebrow">Arrte Review</span>
+    <h2>Research published monthly.</h2>
+    <p class="section-intro">Arrte Review is a monthly publication documenting research and consultancy work across organisational development, quantitative modelling, public health, education, and community impact. Each edition carries one paper drawn from Arrte's field work. ISSN registration is in progress.</p>
+
+    <div class="edition-current">
+      <span class="edition-flag">Current edition</span>
+      <p class="edition-meta">VOLUME 1, ISSUE 1 &nbsp;·&nbsp; SEPTEMBER 2026</p>
+      <h3>Mapping the Invisible: Organisational Capacity Assessment Across Six Sudanese Cultural and Creative Social Enterprises</h3>
+      <p>This paper documents a capacity assessment conducted in April 2021 with six Sudanese social enterprises in the cultural and creative sector, as part of a civil society strengthening programme supported by an international political foundation. Using a three-phase methodology combining a five-day workshop, structured questionnaires, and individual interviews, the assessment mapped each organisation's capacity across governance, human resources, project management, financial management, and external communications.</p>
+      <div class="edition-photos">
+        <img src="cso_participants.jpg" alt="Workshop participants, April 2021, Sudan">
+        <img src="cso_workshop_presentation.jpg" alt="Workshop session, April 2021, Sudan">
+      </div>
+      <p><em>Solara Abdelsamie Adam Ali, Arrte Ltd. Received July 2026, published September 2026.</em></p>
+      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Arrte Review Vol 1 Issue 1">Request the full paper →</a>
     </div>
 
-
-    <div class="case">
-      <span class="case-tab">CASE 005</span>
-      <span class="case-status status-rust">Under review — WHO</span>
-      <h3>Integrated Service Delivery for HIV, TB, Hepatitis &amp; STIs</h3>
-      <p>In response to a World Health Organization call for case studies on integrated service delivery, Arrte worked with Health from Environment Society in Cairo, who developed and piloted the model on the ground, to translate their implementation experience into a documented case study for international review. WHO has confirmed receipt and is reviewing the submission for inclusion in its guidance on integrated service delivery.</p>
-      <p class="meta-line">Implementation: Health from Environment Society, Cairo, led by Amina Agami. Research: Dr. Maysoon Abdalla Mohamed Abdelrahman. Translation &amp; submission: Arrte Ltd.</p>
-    </div>
-
-    <div class="case">
-      <span class="case-tab">CASE 004</span>
-      <span class="case-status status-teal">Completed — 2021</span>
-      <h3>Civil Society &amp; Social Enterprise Capacity Assessment</h3>
-      <p>As part of a programme supporting Sudanese civil society, Solara assessed the organisational capacity, governance, and growth readiness of six creative and cultural enterprises across Sudan. The assessment combined structured workshops, interviews, and survey data to identify each group's strengths and governance gaps, producing recommendations that fed directly into the wider programme's ongoing support to the sector.</p>
-      <p class="meta-line">Organisational capacity assessment, delivered through an international civil-society programme.</p>
-      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Social Enterprise Capacity Assessment">Request the full case study →</a>
-    </div>
-
-
-    <div class="case">
-      <span class="case-tab">CASE 003</span>
-      <span class="case-status status-teal">Completed — 2020</span>
-      <h3>Ministry HR &amp; Organisational Reform</h3>
-      <p>Engaged to support a federal government ministry in Sudan through an international development programme, Solara led a structured organisational diagnostic: interviews with every head of department, a ministry-wide staff survey, and a review of existing policy and structure. The consultancy produced new job descriptions for the ministry's 180+ staff, a revised organisational structure proposal, a communications strategy, and a roadmap for competency frameworks and performance management, work directly adopted into the ministry's ongoing reform process.</p>
-      <p class="meta-line">HR &amp; organisational development consultancy, delivered through an international development programme.</p>
-      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Ministry HR %26 Organisational Reform">Request the full case study →</a>
-    </div>
-
-
-    <div class="case">
-      <span class="case-tab">CASE 002</span>
-      <span class="case-status status-teal">Completed</span>
-      <h3>Workforce Flexibility for Staff Development</h3>
-      <p>At a government mission abroad, four staff members wanted to pursue formal qualifications, but class schedules conflicted with shift patterns, and initial reviews found no way to accommodate them. Working with department managers, Solara mapped existing rostering flexibility and time-off mechanisms into an education-integration framework that required no policy exception and no new budget. All four staff completed their qualifications with zero disruption to operational coverage, and the framework was later adopted as standard practice.</p>
-      <p class="meta-line">Designed and led by Arrte's founder, in partnership with departmental management.</p>
-      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Workforce Flexibility">Request the full case study →</a>
-    </div>
-
-
-    <div class="case">
-      <span class="case-tab">CASE 001</span>
-      <span class="case-status status-teal">Completed — 2014–2015</span>
-      <h3>Currency Risk &amp; Payroll Mathematical Modelling</h3>
-      <p>During a period of severe currency devaluation affecting a government mission abroad, Solara identified a mathematical flaw in how salary budgets were calculated: a static exchange rate assumption that bore no relation to how funds actually moved between currencies. Correcting it exposed a substantial overstatement of true costs and freed up budget that had effectively never been missing.</p>
-      <p>The reallocation funded a ten-month retroactive pay correction for local staff, a 39% increase in real salary value, and a permanent 56% reduction in reported payroll costs, all without new funding.</p>
-      <p class="meta-line">Mathematical modelling &amp; systems analysis led independently by Arrte's founder.</p>
-      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Currency Risk %26 Payroll Modelling">Request the full case study →</a>
-    </div>
-
+    <span class="archive-heading">Archive</span>
+    <p class="archive-note">Further editions will be listed here as they are published. Arrte Review publishes monthly.</p>
+    <p class="issn-note">ISSN registration in progress. Peer review process under development.</p>
   </section>
+
+  <!-- COMMUNITY IMPACT -->
   <section id="impact">
-    <span class="eyebrow">Community &amp; impact work</span>
-    <h2>Some of this was never billed.</h2>
-    <p class="section-intro">Alongside paid consultancy, Arrte's founder has spent years on self-funded, community-driven work in Sudan, often unpaid, that has reached thousands of families directly.</p>
-
-    <div class="case">
-      <span class="case-tab impact-tab">IMPACT 01</span>
-      <span class="case-status status-graphite">Paused 2023 — rebuilding</span>
-      <h3>Teaching Them How to Fish: Skills Training &amp; Revolving Microfinance</h3>
-      <p>Teaching Them How to Fish channels charitable giving, zakat and sadaqa, into something other than direct aid: a revolving fund that trains people in financial management, resource management, and a trade, then finances them to start their own micro-businesses. Each funded entrepreneur returns 10% of profits into the fund, financing the next cohort. Training was delivered largely by volunteer practitioners who gave their time at no cost.</p>
-      <p>Over more than ten years of continuous, steadily growing operation, the programme reached more than 17,000 families, the majority women-led, and held capital of over 6 million Sudanese pounds, before the war that disrupted Sudan in April 2023 halted it entirely. Rebuilding is underway.</p>
-      <p class="meta-line">Designed, funded, and led by Arrte's founder for over a decade, delivered through a volunteer network of practitioners across Sudan.</p>
-      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Teaching Them How to Fish">Request the full case study →</a>
-    </div>
-
-    <div class="case">
-      <span class="case-tab impact-tab">IMPACT 02</span>
-      <span class="case-status status-teal">Completed</span>
-      <h3>Mobile Clinics During the Khartoum Floods</h3>
-      <p>When seasonal flooding hit Khartoum, Solara led a crowdfunding campaign to fund a rapid medical response for people who could not otherwise afford care. The campaign raised enough to run around 14 mobile clinics, staffed by physicians, dentists, biomedical scientists, and pharmacists, many of them young professionals looking for a meaningful way to help, with rented equipment and a stocked supply of free medicine.</p>
-      <p class="meta-line">Crowdfunding and delivery led by Arrte's founder, with volunteer medical professionals.</p>
-      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Mobile Clinics">Request the full case study →</a>
-    </div>
-
-    <div class="case">
-      <span class="case-tab impact-tab">IMPACT 03</span>
-      <span class="case-status status-graphite">Disrupted by political change — 2021</span>
-      <h3>Advocating for Youth Land Access &amp; Food Security</h3>
-      <p>Working with contacts in government, Solara developed and advanced a proposal to allocate land to young people for food production, under structured conditions. The proposal moved through ministerial channels and was nearing approval when a change in government dissolved the transitional administration handling it. The underlying model remains active work Arrte intends to pursue through non-governmental channels.</p>
-      <a class="request-link" href="mailto:support@arrteltd.com?subject=Request: Case Study – Youth Land Access %26 Food Security">Request the full case study →</a>
+    <span class="eyebrow">Community &amp; social impact</span>
+    <h2>Some of the most important work was never billed.</h2>
+    <p class="section-intro">Alongside paid consultancy, Arrte's founder has spent years on self-funded, community-driven work in Sudan that has reached thousands of families directly. Both initiatives are documented as papers in forthcoming editions of Arrte Review.</p>
+    <div class="impact-grid">
+      <div class="impact-card">
+        <h3>Teaching Them How to Fish</h3>
+        <p>A revolving microfinance programme channelling zakat and sadaqa into vocational training and business start-up capital. Over thirteen years, it reached more than 17,000 families, the majority women-led, before the 2023 war halted operations. Rebuilding is underway.</p>
+      </div>
+      <div class="impact-card">
+        <h3>Mobile Clinics, Khartoum Floods</h3>
+        <p>Fourteen weekly mobile clinics run across flood-affected areas of Khartoum during the 2021 flood season, funded entirely through a social network crowdfunding campaign and staffed by volunteer physicians, dentists, biomedical scientists, and pharmacists.</p>
+      </div>
     </div>
   </section>
+
+  <!-- CONTACT -->
   <section id="contact">
     <span class="eyebrow">Contact</span>
     <h2>Start a conversation.</h2>
@@ -523,13 +381,15 @@
       <span class="contact-row">→ <a href="https://www.linkedin.com/company/arrte-ltd/" target="_blank" rel="noopener">linkedin.com/company/arrte-ltd</a></span>
     </div>
   </section>
+
 </main>
 
 <footer class="wrap">
   Arrte Ltd · Registered in England &amp; Wales · 124 City Road, London EC1V 2NX<br>
   © 2026 Arrte Ltd. All rights reserved.
   <div class="footer-reg">
-    Company number: 10383967 &nbsp;·&nbsp; A capability statement for procurement and due diligence is available on request: <a href="mailto:support@arrteltd.com?subject=Capability Statement Request" style="border-bottom:1px solid var(--line);">support@arrteltd.com</a>
+    Company number: 10383967 &nbsp;·&nbsp; Capability statement available on request: <a href="mailto:support@arrteltd.com?subject=Capability Statement Request" style="border-bottom:1px solid var(--line);">support@arrteltd.com</a><br>
+    This website was developed with the assistance of Claude, an AI assistant by Anthropic.
   </div>
 </footer>
 
